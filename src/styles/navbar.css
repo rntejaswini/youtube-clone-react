@@ -1,0 +1,47 @@
+.navbar {
+  background: #212121;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.yt-icon {
+  background: #ff0000;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.yt-text {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.search-box {
+  flex: 1;
+  display: flex;
+  max-width: 600px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+}
+
+.search-box button {
+  padding: 8px 16px;
+  background: #ff0000;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
